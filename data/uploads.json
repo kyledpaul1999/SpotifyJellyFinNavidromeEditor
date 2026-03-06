@@ -1,0 +1,40 @@
+{
+  "uploads": [
+    {
+      "id": "de3b2a9b-3282-4e05-8563-28edc596bfb3",
+      "filename": "test.csv",
+      "total_tracks": 5,
+      "status": "pending",
+      "processed_tracks": 0,
+      "metadata": {},
+      "created_at": "2025-11-22T02:38:36.933Z",
+      "updated_at": "2025-11-22T02:38:36.933Z",
+      "createdAt": "2025-11-22T02:38:36.933Z",
+      "updatedAt": "2025-11-22T02:38:36.933Z"
+    }
+  ],
+  "songs": [
+    {
+      "key": "test artist 1::test song 1",
+      "artist": "Test Artist 1",
+      "title": "Test Song 1",
+      "album": "Test Album 1",
+      "filePath": "/music/Test Artist 1/Test Album 1/Test Song 1.mp3",
+      "fileHash": "hash1",
+      "duration": 180000,
+      "addedAt": "2025-11-19T22:56:02.293Z"
+    },
+    {
+      "key": "test artist 2::test song 2",
+      "artist": "Test Artist 2",
+      "title": "Test Song 2",
+      "album": "Test Album 2",
+      "filePath": "/music/Test Artist 2/Test Album 2/Test Song 2.mp3",
+      "fileHash": "hash2",
+      "duration": 240000,
+      "addedAt": "2025-11-19T22:56:02.294Z"
+    }
+  ],
+  "jobs": {},
+  "settings": {}
+}

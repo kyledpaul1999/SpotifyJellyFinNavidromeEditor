@@ -1,0 +1,6 @@
+Spotify URI,Track Name,Artist Name,Album Name,Duration (ms),Added Date,Added By,Removed Date,Removed By,Playlist Name,Playlist URI,Playlist Description,Playlist Owner,Playlist Followers,Playlist Tracks,Playlist Duration
+spotify:track:1,Blinding Lights,The Weeknd,After Hours,200040,2020-01-01,user1,,,My Playlist,spotify:playlist:1,My favorite songs,user1,100,50,10002000
+spotify:track:2,Watermelon Sugar,Harry Styles,Fine Line,174000,2020-02-01,user1,,,My Playlist,spotify:playlist:1,My favorite songs,user1,100,50,10002000
+spotify:track:3,Levitating,Dua Lipa,Future Nostalgia,203000,2020-03-01,user1,,,My Playlist,spotify:playlist:1,My favorite songs,user1,100,50,10002000
+spotify:track:4,Good 4 U,Olivia Rodrigo,SOUR,178000,2020-04-01,user1,,,My Playlist,spotify:playlist:1,My favorite songs,user1,100,50,10002000
+spotify:track:5,Stay,The Kid LAROI & Justin Bieber,F*CK LOVE 3: OVER YOU,141000,2020-05-01,user1,,,My Playlist,spotify:playlist:1,My favorite songs,user1,100,50,10002000

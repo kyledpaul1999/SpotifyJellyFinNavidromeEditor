@@ -1,0 +1,6 @@
+Track URI,Track Name,Album Name,Artist Name(s),Release Date,Duration (ms),Popularity,Explicit,Added By,Added At,Genres,Record Label,Danceability,Energy,Key,Loudness,Mode,Speechiness,Acousticness,Instrumentalness,Liveness,Valence,Tempo,Time Signature
+spotify:track:1,Song One,Album A,Artist Alpha,2023-01-01,180000,85,FALSE,user1,2023-01-15,J-Pop,Label1,0.7,0.8,1,-5.0,1,0.05,0.2,0.0,0.1,0.6,120,4
+spotify:track:2,Song Two,Album B,Artist Beta,2023-02-01,200000,82,FALSE,user2,2023-02-15,J-Pop,Label2,0.6,0.7,2,-6.0,0,0.04,0.3,0.0,0.2,0.5,110,4
+spotify:track:3,Song Three,Album A,Artist Alpha,2023-01-15,190000,88,FALSE,user1,2023-01-20,J-Pop,Label1,0.8,0.9,1,-4.0,1,0.03,0.1,0.0,0.1,0.7,125,4
+spotify:track:4,Song Four,Album C,Artist Gamma,2023-03-01,210000,80,FALSE,user3,2023-03-15,J-Pop,Label3,0.5,0.6,3,-7.0,0,0.06,0.4,0.0,0.3,0.4,105,4
+spotify:track:5,Song Five,Album B,Artist Beta,2023-02-15,220000,84,FALSE,user2,2023-02-20,J-Pop,Label2,0.65,0.75,2,-5.5,1,0.035,0.25,0.0,0.15,0.55,115,4
